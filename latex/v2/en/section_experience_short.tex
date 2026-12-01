@@ -12,45 +12,58 @@
 \sectionTitle{Professional Experience}{\faSuitcase}
 \begin{experiences}
 \experience
-  {June 2025}{Senior Machine Learning Engineer - Consultant}{SEIDOR ANALYTICS}{Lima, PE}
+  {November 2026}{Artificial Intelligence Operations (AIOps)}{MiBanco}{Lima, PE}
   {Hybrid}{Full-time}
   {Present} {
-    Provided consulting services for beverage enterprises across LATAM, designing scalable data platforms and end-to-end ML systems.
-    \clientblock{Koandina}{Beverage Industry}{%
+    \begin{itemize}
+      \item Automate operations for MiBanco's agentic WhatsApp assistant, built on \textbf{AWS Bedrock} with \textbf{Strands Agents}, Knowledge Bases and custom tools, including automatic redeploys.
+      \item Build \textbf{GitHub Actions} quality gates that test every chatbot release before production, and extend \textbf{AgentSight}, the agent-evaluation platform, across backend, frontend and CI/CD.
+      \item Drive infrastructure cost reduction and process improvements for the platform.
+    \end{itemize}
+  }
+  {{Agentic AI}, AIOps, {AWS Bedrock}, Strands Agents, {GitHub Actions}, CI/CD, WhatsApp}
+% SEIDOR is written as loose longtable rows (instead of \experience, which
+% wraps the whole body in an unbreakable minipage): its 5-client block is
+% taller than the space left on page 1, and longtable never splits a single
+% row across pages, so with \experience the whole block jumps to page 2 and
+% leaves a large gap on page 1. As separate rows, longtable spreads the
+% \clientblock entries across pages naturally. Same layout as es/.
+\textbf{June 2025} & \textbf{Senior Machine Learning Engineer - Consultant, \textsc{SEIDOR ANALYTICS}, Lima, PE} \hfill \emph{Hybrid, Full-time} \\[\cvrowheadsep]
+\textbf{November 2026} & Provided consulting services for beverage enterprises across LATAM, designing scalable data platforms and end-to-end ML systems. \\
+    & \clientblock{Koandina}{Beverage Industry}{%
       \begin{itemize}
         \item Built real-time data architectures using Kinesis, Glue, and Athena, exposing curated datasets through AppSync APIs for ML and analytics teams across multi-country operations.
         \item Implemented Route 53 for DNS scaling and disaster recovery.
         \item Optimized cloud infrastructure through refactoring of legacy data ingestion modules and deployment automation with IaC (CDK/SAM), reducing operational costs.
       \end{itemize}
-    }
-    \clientblock{Bodegas La Negrita (BLN)}{Spirits \& Liquor Distribution}{%
+    } \\
+    & \clientblock{Bodegas La Negrita (BLN)}{Spirits \& Liquor Distribution}{%
       \begin{itemize}
         \item Led forecasting model development in Snowflake ML for multiple product lines.
         \item Designed feature pipelines and automated inference workflows.
         \item Built Streamlit and Power BI dashboards; integrated Azure data into Snowflake for analytics and feature engineering.
       \end{itemize}
-    }
-    \clientblock{Arca Continental}{Beverage Industry}{%
+    } \\
+    & \clientblock{Arca Continental}{Beverage Industry}{%
       \begin{itemize}
         \item Implemented an end-to-end MLOps framework in Snowflake for regression models.
         \item Used Feature Store and Model Registry for lifecycle governance.
         \item Dynamically scaled Snowflake compute clusters to parallelize regression-model training, significantly cutting training times on large-scale data loads.
       \end{itemize}
-    }
-    \clientblock{Industrias San Miguel (ISM)}{Beverage Industry}{%
+    } \\
+    & \clientblock{Industrias San Miguel (ISM)}{Beverage Industry}{%
       \begin{itemize}
         \item Designed and deployed an \textbf{Agentic RAG} assistant for internal documents on an on-premises \textbf{NVIDIA DGX} system to meet strict data-privacy requirements.
         \item Developed a demand forecasting model in Snowflake ML to project sales for the next 18 months across Peru, Chile, Guatemala, the Dominican Republic, Haiti, and Brazil.
       \end{itemize}
-    }
-    \clientblock{Innova Sports}{Retail Industry}{%
+    } \\
+    & \clientblock{Innova Sports}{Retail Industry}{%
       \begin{itemize}
         \item Developed demand forecasting solutions for retail products based on planned discount campaign scenarios.
         \item Used Amazon SageMaker notebooks for exploratory data analysis, SageMaker training jobs for model development, and SageMaker Pipelines to automate model training and inference workflows.
       \end{itemize}
-    }
-  }
-  {{Agentic AI}, RAG, {NVIDIA DGX}, Snowflake ML, {AWS (Kinesis, Athena, SageMaker, CloudFormation)}, Azure, Python, MLOps}
+    } \\
+    & \rule{0pt}{\cvtagrowheight}\small{\foreach \n in {{Agentic AI}, RAG, {NVIDIA DGX}, Snowflake ML, {AWS (Kinesis, Athena, SageMaker, CloudFormation)}, Azure, Python, MLOps}{\cvtag{\n}}}\vspace{\cvrowtagsep} \\
 
 \experience
   {November 2024}{Tech Lead}{Sokso}{Lima, PE}
